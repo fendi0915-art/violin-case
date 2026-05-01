@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>Fendi Violin Case</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  body{
+    margin:0;
+    background:#0b0b0b;
+    color:#eaeaea;
+    font-family:'Playfair Display', serif;
+  }
+
+  nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:14px;
+    background:rgba(11,11,11,0.75);
+    backdrop-filter: blur(10px);
+    font-size:12px;
+    letter-spacing:2px;
+    z-index:10;
+  }
+
+  nav a{
+    color:#d4af37;
+    text-decoration:none;
+  }
+
+  section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:60px 20px;
+  }
+
+  h1,h2{
+    font-family:'Cinzel', serif;
+    letter-spacing:3px;
+    margin:0;
+  }
+
+  h1{
+    font-size:60px;
+    color:#d4af37;
+  }
+
+  h2{
+    font-size:32px;
+    color:#d4af37;
+  }
+
+  p{
+    max-width:700px;
+    line-height:1.8;
+    color:#cfcfcf;
+  }
+
+  .price{
+    color:#d4af37;
+    font-size:26px;
+    margin-top:10px;
+  }
+
+  .card{
+    border:1px solid rgba(212,175,55,0.25);
+    padding:25px;
+    max-width:720px;
+    margin-top:20px;
+    transition:0.3s;
+  }
+
+  .card:hover{
+    transform:translateY(-5px);
+    border-color:#d4af37;
+  }
+
+  .btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:14px 28px;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    text-decoration:none;
+    transition:0.3s;
+  }
+
+  .btn:hover{
+    background:#d4af37;
+    color:#0b0b0b;
+  }
+
+  /* COLORS */
+  .orange{color:#ff9b4a;}
+  .grey{color:#b0b0b0;}
+  .gold{color:#d4af37;}
+
+  /* BACKGROUND SECTIONS */
+  .bg-orange{background:linear-gradient(180deg,#0b0b0b,#1a120d);}
+  .bg-grey{background:linear-gradient(180deg,#0b0b0b,#111111);}
+  .bg-gold{background:linear-gradient(180deg,#0b0b0b,#1a1610);}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#orange">ORANGE</a>
+  <a href="#grey">GREY</a>
+  <a href="#gold">GOLD</a>
+  <a href="#order">ORDER</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <h1>FENDI</h1>
+  <p>VIOLIN CASE · PURE HANDMADE · BLACK GOLD SYSTEM</p>
+</section>
+
+<!-- ORANGE -->
+<section id="orange" class="bg-orange">
+  <h2 class="orange">ARTISTIC ORANGE</h2>
+  <p>
+    為情緒與舞台而生的琴盒。  
+    溫度、張力與個人表達的延伸。
+  </p>
+
+  <div class="card">
+    <p>🧡 愛馬仕橘版本</p>
+    <p class="price">NT$ 38,000</p>
+    <p>Emotion-driven performance identity</p>
+    <a class="btn" href="https://line.me/ti/p/fendi-chang">ORDER</a>
+  </div>
+</section>
+
+<!-- GREY -->
+<section id="grey" class="bg-grey">
+  <h2 class="grey">PROFESSIONAL GREY</h2>
+  <p>
+    冷靜、精準、結構導向。  
+    為競賽與專業演奏者設計。
+  </p>
+
+  <div class="card">
+    <p>🩶 太空灰版本</p>
+    <p class="price">NT$ 38,000</p>
+    <p>Precision & control identity</p>
+    <a class="btn" href="https://line.me/ti/p/fendi-chang">ORDER</a>
+  </div>
+</section>
+
+<!-- GOLD -->
+<section id="gold" class="bg-gold">
+  <h2 class="gold">LUXURY GOLD</h2>
+  <p>
+    身份象徵與收藏級工藝。  
+    限量存在，而非標準產品。
+  </p>
+
+  <div class="card">
+    <p>💛 芬迪黃版本</p>
+    <p class="price">NT$ 42,000</p>
+    <p>Limited luxury craftsmanship</p>
+    <a class="btn" href="https://line.me/ti/p/fendi-chang">ORDER</a>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+  <h2>PURE HANDMADE</h2>
+  <p>
+    每一只琴盒皆為手工製作，非量產工業品。  
+    皮革張力、縫線與結構皆獨立調整。
+  </p>
+
+  <p class="gold">LINE: fendi-chang</p>
+  <p class="gold">IG: ssuyuan_chang_fendi</p>
+  <p class="gold">FB: 張絲媛</p>
+
+  <a class="btn" href="https://line.me/ti/p/fendi-chang">CONTACT / ORDER</a>
+</section>
+
+</body>
+</html>
